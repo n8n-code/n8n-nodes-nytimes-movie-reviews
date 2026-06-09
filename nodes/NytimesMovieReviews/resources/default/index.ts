@@ -27,9 +27,9 @@ export const defaultDescription: INodeProperties[] = [
 					}
 				},
 				{
-					"name": "GET Reviews Search Json",
-					"value": "GET Reviews Search Json",
-					"action": "GET Reviews Search Json",
+					"name": "GET Reviews Search JSON",
+					"value": "GET Reviews Search JSON",
+					"action": "GET Reviews Search JSON",
 					"description": "",
 					"routing": {
 						"request": {
@@ -91,7 +91,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -130,7 +130,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -155,7 +155,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -190,7 +190,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -215,7 +215,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -240,7 +240,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -265,7 +265,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -290,7 +290,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -315,13 +315,13 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",
@@ -341,7 +341,7 @@ export const defaultDescription: INodeProperties[] = [
 						"Default"
 					],
 					"operation": [
-						"GET Reviews Search Json"
+						"GET Reviews Search JSON"
 					]
 				}
 			}
@@ -458,7 +458,7 @@ export const defaultDescription: INodeProperties[] = [
 			}
 		},
 		{
-			"displayName": "Api Key",
+			"displayName": "API Key",
 			"name": "security_apikey",
 			"type": "string",
 			"default": "",

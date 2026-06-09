@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class NytimesMovieReviews implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'nytimes-movie-reviews',
+		displayName: 'Nytimes Movie Reviews',
 		name: 'N8nDevNytimesMovieReviews',
 		icon: { light: 'file:./nytimes-movie-reviews.png', dark: 'file:./nytimes-movie-reviews.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
 		description: 'With the Movie Reviews API, you can search New York Times movie reviews by keyword and get lists of NYT Critics\' Picks',
-		defaults: { name: 'nytimes-movie-reviews' },
+		defaults: { name: 'Nytimes Movie Reviews' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],

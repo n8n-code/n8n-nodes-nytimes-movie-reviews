@@ -53,9 +53,14 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Get critics, Get reviews search json, Get reviews |
+<details>
+<summary><b>Default</b> (3 operations)</summary>
+
+- Get Critics
+- Get Reviews Search JSON
+- Get Reviews
+
+</details>
 
 ---
 

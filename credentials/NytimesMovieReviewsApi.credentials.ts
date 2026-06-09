@@ -8,7 +8,7 @@ import type {
 export class NytimesMovieReviewsApi implements ICredentialType {
 	name = 'N8nDevNytimesMovieReviewsApi';
 
-	displayName = 'nytimes-movie-reviews API';
+	displayName = 'Nytimes Movie Reviews API';
 
 	icon: Icon = { light: 'file:../nodes/NytimesMovieReviews/nytimes-movie-reviews.png', dark: 'file:../nodes/NytimesMovieReviews/nytimes-movie-reviews.dark.png' };
 
@@ -22,7 +22,7 @@ export class NytimesMovieReviewsApi implements ICredentialType {
 			default: 'http://api.nytimes.com/svc/movies/v2',
 			required: true,
 			placeholder: 'http://api.nytimes.com/svc/movies/v2',
-			description: 'The base URL of your nytimes-movie-reviews API server',
+			description: 'The base URL of your Nytimes Movie Reviews API server',
 		},
 		{
 			displayName: 'API Key',
