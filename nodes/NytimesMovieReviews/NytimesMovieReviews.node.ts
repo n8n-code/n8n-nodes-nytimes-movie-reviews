@@ -1,0 +1,48 @@
+import { NodeConnectionTypes, type INodeType, type INodeTypeDescription } from 'n8n-workflow';
+import { defaultDescription } from './resources/default';
+
+export class NytimesMovieReviews implements INodeType {
+	description: INodeTypeDescription = {
+		displayName: 'nytimes-movie-reviews',
+		name: 'N8nDevNytimesMovieReviews',
+		icon: { light: 'file:./nytimes-movie-reviews.png', dark: 'file:./nytimes-movie-reviews.dark.png' },
+		group: ['input'],
+		version: 1,
+		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
+		description: 'With the Movie Reviews API, you can search New York Times movie reviews by keyword and get lists of NYT Critics\' Picks',
+		defaults: { name: 'nytimes-movie-reviews' },
+		usableAsTool: true,
+		inputs: [NodeConnectionTypes.Main],
+		outputs: [NodeConnectionTypes.Main],
+		credentials: [
+			{
+				name: 'N8nDevNytimesMovieReviewsApi',
+				required: true,
+			},
+		],
+		requestDefaults: {
+			baseURL: '={{\$credentials.url}}',
+			headers: {
+				Accept: 'application/json',
+				'Content-Type': 'application/json',
+			},
+		},
+		properties: [
+		{
+			"displayName": "Resource",
+			"name": "resource",
+			"type": "options",
+			"noDataExpression": true,
+			"options": [
+				{
+					"name": "Default",
+					"value": "Default",
+					"description": ""
+				}
+			],
+			"default": ""
+		},
+		...defaultDescription
+		],
+	};
+}
