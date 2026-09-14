@@ -1,7 +1,7 @@
 {
   "name": "@n8n-dev/n8n-nodes-nytimes-movie-reviews",
-  "version": "1.0.1",
-  "description": "With the Movie Reviews API, you can search New York Times movie reviews by keyword and get lists of NYT Critics' Picks",
+  "version": "1.0.2",
+  "description": "Search NYT movie reviews by keyword and retrieve Critics' Picks via API.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-nytimes-movie-reviews",
   "keywords": [
